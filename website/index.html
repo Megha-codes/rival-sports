@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rival Sports Rehab | Physiotherapy &amp; Rehabilitation in Kolkata</title>
-<meta name="description" content="Physiotherapy and rehabilitation in Kolkata by Performance Plus Physio at Rival Sports Rehab, led by Dr. Dibyajit Mitra. Pain relief, joint care, post-surgery recovery, arthritis, dry needling and sports injury rehab. Centres in Rajarhat and Vivekananda Sarani, open 6:30 AM to 11 PM daily.">
+<meta name="description" content="Physiotherapy and rehabilitation in Kolkata by Performance Plus Physio at Rival Sports Rehab, led by Dr. Dibyajit Mitra. Pain relief, joint care, post-surgery recovery, arthritis, dry needling and sports injury rehab. Centres in Rajarhat and Kalikapur, open 6:30 AM to 11 PM daily.">
 <meta name="theme-color" content="#2E2E30">
 <meta property="og:title" content="Rival Sports Rehab | Physiotherapy & Rehabilitation in Kolkata">
 <meta property="og:description" content="Physiotherapy and rehabilitation for pain relief, joint care, post-surgery recovery and sports injuries. Two centres in Kolkata, open every day.">
@@ -279,6 +279,35 @@
   .book-note { display: flex; gap: 12px; align-items: flex-start; font-size: 14px; color: var(--text-dark); background: var(--red-tint); border-radius: 12px; padding: 14px 16px; margin-bottom: 26px; }
   .book-note svg { width: 20px; height: 20px; flex: none; color: var(--red); margin-top: 2px; }
   .book-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  /* booking payment (UPI QR) */
+  .pay { margin-top: 56px; display: grid; grid-template-columns: 340px 1fr; gap: 48px; align-items: center; padding: 40px; border-radius: 22px; background: var(--charcoal); color: var(--light); box-shadow: 0 24px 60px rgba(46,46,48,.18); }
+  .pay-qr { display: grid; gap: 14px; justify-items: center; }
+  .pay-qr img { width: 100%; max-width: 340px; height: auto; border-radius: 18px; background: #fff; box-shadow: 0 0 0 6px rgba(245,245,245,.08); }
+  .light .pay .btn-ghost { border-color: rgba(245,245,245,.45); color: var(--text-light); }
+  .light .pay .btn-ghost:hover { background: var(--light); color: var(--charcoal); border-color: var(--light); }
+  .light .pay .eyebrow { color: var(--text-light); background: rgba(245,245,245,.08); border: 1px solid var(--line-dark); }
+  .light .pay .eyebrow::before { background: var(--red-on-dark); }
+  .light .pay .red { color: var(--red-on-dark); }
+  .pay-body h3 { font-family: var(--head); font-weight: 800; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; margin: 16px 0 12px; color: var(--light); }
+  .pay-lead { margin: 0 0 22px; color: var(--muted-light); font-size: 16px; }
+  .pay-lead strong { color: var(--light); }
+  .pay-steps { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 12px; }
+  .pay-steps li { display: flex; gap: 14px; align-items: flex-start; font-size: 15.5px; color: var(--muted-light); }
+  .pay-steps strong { color: var(--light); }
+  .pay-steps .n { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--red); color: #fff; font: 700 13.5px var(--head); margin-top: -2px; }
+  .pay-adjust { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; margin-bottom: 22px; border-radius: 12px; background: rgba(245,245,245,.07); border: 1px solid var(--line-dark); font-size: 15px; color: var(--muted-light); }
+  .pay-adjust strong { color: var(--light); }
+  .pay-adjust svg { width: 20px; height: 20px; flex: none; color: #25D366; margin-top: 1px; }
+  .btn-wa { background: #25D366; color: #0b2e17; border-color: #25D366; }
+  .btn-wa:hover { background: #1fbd5a; border-color: #1fbd5a; transform: translateY(-2px); }
+  .pay-tip { margin: 14px 0 0; font-size: 13.5px; color: var(--muted-light); }
+  .pay-tip strong { color: var(--light); }
+  @media (max-width: 860px) {
+    .pay { grid-template-columns: 1fr; gap: 28px; padding: 26px 20px; margin-top: 40px; }
+    .pay-qr img { max-width: 300px; }
+    .pay .btn-wa { width: 100%; justify-content: center; }
+  }
   .form-frame { background: #fff; border: 1px solid var(--line-light); border-radius: 20px; overflow: hidden; box-shadow: 0 24px 60px rgba(46,46,48,.12); }
   .form-frame iframe { display: block; width: 100%; height: 1900px; border: 0; }
   .form-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 18px; background: var(--light); color: var(--muted-dark); font-size: 13.5px; border-top: 1px solid var(--line-light); }
@@ -406,6 +435,7 @@
   .msg ul, .msg ol { margin: 4px 0 8px; padding-left: 20px; } .msg li { margin: 2px 0; }
   .msg.bot strong { color: var(--charcoal); }
   .msg .note { font-size: 13px; color: var(--red); }
+  .msg .msg-qr { display: block; width: 100%; max-width: 200px; height: auto; margin: 4px 0 10px; border-radius: 12px; border: 1px solid var(--line-light); }
   .msg-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
   .msg-actions a, .msg-actions button {
     display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 8px; font: 600 13px var(--body); cursor: pointer;
@@ -515,6 +545,7 @@
   <symbol id="i-zoom" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></g></symbol>
   <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
 </svg>
 
 <header class="nav">
@@ -560,7 +591,7 @@
           </a>
         </div>
         <div class="hero-stats">
-          <div class="hero-stat"><svg aria-hidden="true"><use href="#i-pin"/></svg><div class="num">2 centres</div><div class="label">Rajarhat &amp; Vivekananda Sarani</div></div>
+          <div class="hero-stat"><svg aria-hidden="true"><use href="#i-pin"/></svg><div class="num">2 centres</div><div class="label">Rajarhat &amp; Kalikapur</div></div>
           <div class="hero-stat"><svg aria-hidden="true"><use href="#i-clock"/></svg><div class="num">Open daily</div><div class="label">6:30 AM – 11:00 PM</div></div>
           <div class="hero-stat"><svg aria-hidden="true"><use href="#i-check"/></svg><div class="num">7 programmes</div><div class="label">Pain, joints, surgery &amp; sport</div></div>
           <div class="hero-stat"><svg aria-hidden="true"><use href="#i-phone"/></svg><div class="num">On call</div><div class="label">+91 98042 18167</div></div>
@@ -797,10 +828,10 @@
         <p>Register in two minutes. Tell us about your pain or condition, pick a preferred date and time, and we'll take it from there.</p>
         <ol class="book-steps">
           <li><span class="n">1</span><div><strong>Fill in the form</strong><span>Your details, health concern and preferred slot.</span></div></li>
-          <li><span class="n">2</span><div><strong>Pay the registration fee</strong><span>Scan the UPI QR code shown at the end of the form.</span></div></li>
-          <li><span class="n">3</span><div><strong>Send the payment screenshot on WhatsApp</strong><span>We confirm your appointment once we receive it.</span></div></li>
+          <li><span class="n">2</span><div><strong>Pay ₹199 to book your session</strong><span>Scan our UPI QR code below with any UPI app.</span></div></li>
+          <li><span class="n">3</span><div><strong>Send the payment screenshot on WhatsApp</strong><span>To +91 98042 18167. We confirm your booking once we receive it.</span></div></li>
         </ol>
-        <div class="book-note"><svg aria-hidden="true"><use href="#i-info"/></svg><div>Your appointment is booked only after we receive the payment screenshot on WhatsApp.</div></div>
+        <div class="book-note"><svg aria-hidden="true"><use href="#i-info"/></svg><div>Your booking is confirmed only after we receive the payment screenshot on WhatsApp. The ₹199 is adjusted in your final visit amount.</div></div>
         <div class="book-ctas">
           <a class="btn btn-red" href="https://forms.gle/1ZQy8KrBSV5LBSKR9" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-form"/></svg> Open the form</a>
           <a class="btn btn-ghost" href="https://wa.me/919804218167?text=Hi%2C%20I%20have%20filled%20the%20registration%20form.%20Sending%20my%20payment%20screenshot." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg> Send screenshot</a>
@@ -810,6 +841,30 @@
         <iframe title="Rival Sports Rehab Registration Form" loading="lazy"
           src="https://docs.google.com/forms/d/e/1FAIpQLSd39Crn49vdYRhMV8CQSuuiBly_ffTVMw_iUvRho6uFYVwJPA/viewform?embedded=true">Loading the form…</iframe>
         <div class="form-bar"><span>Form not loading?</span><a href="https://forms.gle/1ZQy8KrBSV5LBSKR9" target="_blank" rel="noopener">Open it in a new tab</a></div>
+      </div>
+    </div>
+
+    <!-- Booking payment: UPI QR -->
+    <div class="wrap">
+      <div class="pay reveal" id="pay">
+        <div class="pay-qr">
+          <img src="img/payment-qr.png" alt="UPI QR code for Performance Plus Physio. Scan and pay ₹199 to book your session" width="697" height="860" loading="lazy">
+          <a class="btn btn-ghost pay-save" href="img/payment-qr.png" download="Performance-Plus-Physio-UPI-QR.png"><svg aria-hidden="true"><use href="#i-download"/></svg> Save QR</a>
+        </div>
+        <div class="pay-body">
+          <span class="eyebrow">Booking amount</span>
+          <h3>Pay <span class="red">₹199</span> to book your session.</h3>
+          <p class="pay-lead">Scan this QR code with Google Pay, PhonePe, Paytm, BHIM or any UPI app. The payment goes to <strong>Performance Plus Physio</strong>.</p>
+          <ol class="pay-steps">
+            <li><span class="n">1</span><span><strong>Pay ₹199</strong> by scanning the QR code.</span></li>
+            <li><span class="n">2</span><span><strong>Take a screenshot</strong> of the successful payment.</span></li>
+            <li><span class="n">3</span><span><strong>Send it on WhatsApp</strong> to +91 98042 18167.</span></li>
+            <li><span class="n">4</span><span><strong>Get your confirmation.</strong> Your booking is confirmed only after we receive the screenshot.</span></li>
+          </ol>
+          <div class="pay-adjust"><svg aria-hidden="true"><use href="#i-check"/></svg><div><strong>Not an extra charge.</strong> The ₹199 is adjusted in your final visit amount.</div></div>
+          <a class="btn btn-wa" href="https://wa.me/919804218167?text=Hi%2C%20I%20have%20paid%20%E2%82%B9199%20to%20book%20my%20session.%20Sending%20my%20payment%20screenshot." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg> Send payment screenshot</a>
+          <p class="pay-tip">On your phone? Tap <strong>Save QR</strong>, then open your UPI app and scan the QR from your gallery.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -872,11 +927,11 @@
           </div>
         </article>
         <article class="loc reveal">
-          <iframe title="Map of Vivekananda Sarani Centre" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          <iframe title="Map of Kalikapur Centre" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
             src="https://maps.google.com/maps?q=87%20Vivekananda%20Sarani%2C%20Prince%20Anwar%20Shah%20Connector%2C%20Kolkata%20700078&z=15&output=embed"></iframe>
           <div class="loc-body">
             <span class="eyebrow">Centre 02</span>
-            <h3>Vivekananda Sarani</h3>
+            <h3>Kalikapur</h3>
             <address>87, Vivekananda Sarani, Prince Anwar Shah Connector, next to RX VITAL, Kolkata 700078</address>
             <div class="row">
               <a class="btn btn-red" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=87%2C+Vivekananda+Sarani%2C+Prince+Anwar+Shah+Connector%2C+Next+to+RX+VITAL%2C+Kolkata+700078"><svg aria-hidden="true"><use href="#i-pin"/></svg> Directions</a>
@@ -924,7 +979,7 @@
         <h4>Visit</h4>
         <ul>
           <li><a href="#locations">Rajarhat Centre</a></li>
-          <li><a href="#locations">Vivekananda Sarani Centre</a></li>
+          <li><a href="#locations">Kalikapur Centre</a></li>
           <li>Open daily, 6:30 AM – 11 PM</li>
         </ul>
       </div>
@@ -1083,7 +1138,7 @@
       ],
       locations: [
         { name: "Rajarhat Centre", address: "1st Floor, Purti Star, Rajarhat Main Road, Kolkata, West Bengal 700135" },
-        { name: "Vivekananda Sarani Centre", address: "87, Vivekananda Sarani, Prince Anwar Shah Connector, Next to RX VITAL, Kolkata 700078" }
+        { name: "Kalikapur Centre", address: "123, Kalikapur Road, Kolkata, West Bengal 700078" }
       ]
     };
     const maps = a => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(a);
@@ -1132,19 +1187,23 @@
       "4": () => ({ html: "<p>🩺 <strong>Conditions we treat</strong></p><ul>" + CHAT.conditions.map(s => "<li>" + s + "</li>").join("") +
         "</ul><p>From diagnosis to rehabilitation and return to activity, all under one clinical approach.</p>",
         actions: [{ label: "📝 Book an appointment", choose: "6", cls: "red" }] }),
-      fees: () => ({ html: "<p>For fee details, please call or WhatsApp us at <strong>" + CHAT.phone + "</strong>. It depends on your condition and treatment plan.</p>",
-        actions: [{ label: "📞 Call us", href: CHAT.tel, cls: "red" }, { label: "WhatsApp us", href: waMsg("Hi, I'd like to know about the fees."), cls: "wa" }] }),
+      fees: () => ({ html: "<p>To book a session, you pay a booking amount of <strong>₹199</strong>. It is adjusted in your final visit amount, so it is not an extra charge.</p>" +
+        "<p>For details of the treatment fee, please call or WhatsApp us at <strong>" + CHAT.phone + "</strong>. It depends on your condition and treatment plan.</p>",
+        actions: [{ label: "📝 How to book", choose: "6", cls: "red" }, { label: "📞 Call us", href: CHAT.tel }, { label: "WhatsApp us", href: waMsg("Hi, I'd like to know about the fees."), cls: "wa" }] }),
       "5": () => ({ html: "<p>🚗 <strong>Service Area</strong></p><p>We serve <strong>" + CHAT.area + "</strong>.</p>" }),
       "6": () => ({ html: "<p>📝 <strong>Book an appointment</strong></p>" +
         "<p>Please register using our form (takes about 2 minutes).</p><p><strong>How it works:</strong></p><ol>" +
         "<li>Fill in your details, health concern and preferred date &amp; time.</li>" +
-        "<li>Pay the registration fee using the UPI QR code at the end of the form.</li>" +
-        "<li>Send the <strong>payment screenshot</strong> to us on WhatsApp.</li></ol>" +
-        "<p class='note'>⚠️ Your appointment is confirmed only after we receive the payment screenshot.</p>",
+        "<li>Pay the <strong>₹199 booking amount</strong> by scanning our UPI QR code.</li>" +
+        "<li>Send the <strong>payment screenshot</strong> to us on WhatsApp at " + CHAT.phone + ".</li></ol>" +
+        "<img class='msg-qr' src='img/payment-qr.png' alt='UPI QR code for Performance Plus Physio' width='697' height='860'>" +
+        "<p class='note'>⚠️ Your booking is confirmed only after we receive the payment screenshot.</p>" +
+        "<p>✅ The ₹199 is adjusted in your final visit amount.</p>",
         actions: [
           { label: "📝 Open registration form", href: CHAT.form, cls: "red" },
           { label: "Fill it on this page", scrollTo: "#book" },
-          { label: "📷 Send payment screenshot", href: waMsg("Hi, I have filled the registration form. Sending my payment screenshot."), cls: "wa" }
+          { label: "💳 Show payment QR", scrollTo: "#pay" },
+          { label: "📷 Send payment screenshot", href: waMsg("Hi, I have paid ₹199 to book my session. Sending my payment screenshot."), cls: "wa" }
         ] }),
       "7": () => ({ html: "<p>📞 <strong>Contact Us</strong></p><p>Phone / WhatsApp: <strong>" + CHAT.phone + "</strong><br>Timings: " + CHAT.timings + "</p>" +
         "<p>🚨 <strong>Emergency support:</strong> call " + CHAT.phone + " right away.</p>",

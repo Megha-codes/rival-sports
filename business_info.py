@@ -21,6 +21,7 @@ LOCATIONS = [
 ]
 
 TIMINGS = "6:30 AM to 11:00 PM"
+BOOKING_AMOUNT = "₹199"  # paid by UPI to book a session; adjusted in the final visit amount
 SERVICE_AREA = "Kolkata and its surrounding areas"
 
 SERVICES = [
@@ -96,7 +97,9 @@ CONDITIONS_TEXT = (
 )
 
 FEES_TEXT = (
-    f"For fee details, please call us at *{PHONE}*. "
+    f"To book a session, you pay a booking amount of *{BOOKING_AMOUNT}*. "
+    "It is adjusted in your final visit amount, so it is not an extra charge. Reply *6* to see how to book.\n\n"
+    f"For details of the treatment fee, please call us at *{PHONE}*. "
     "It depends on your condition and treatment plan."
 )
 
@@ -119,8 +122,9 @@ EMERGENCY_TEXT = (
 
 FALLBACK_TEXT = "Sorry, I didn't quite get that. 🙂\n\n" + MENU_TEXT
 
-# Registration & booking happens through this Google Form (it also shows the UPI QR code for the fee).
+# Registration & booking happens through this Google Form. Booking needs a UPI payment (QR below).
 REGISTRATION_FORM_URL = "https://forms.gle/1ZQy8KrBSV5LBSKR9"
+PAYMENT_QR_URL = "https://rivalsports.in/img/payment-qr.png"
 
 BOOKING_TEXT = (
     "📝 *Book an appointment*\n\n"
@@ -128,14 +132,16 @@ BOOKING_TEXT = (
     f"👉 {REGISTRATION_FORM_URL}\n\n"
     "*How it works:*\n"
     "1️⃣ Fill in your details, health concern and preferred date & time.\n"
-    "2️⃣ Pay the registration fee using the UPI QR code at the end of the form.\n"
+    f"2️⃣ Pay the *{BOOKING_AMOUNT} booking amount* to *Performance Plus Physio* by scanning our UPI QR code:\n"
+    f"👉 {PAYMENT_QR_URL}\n"
     "3️⃣ Send the *payment screenshot* here in this chat.\n\n"
-    "⚠️ Your appointment is confirmed only after we receive the payment screenshot.\n\n"
+    "⚠️ Your booking is confirmed only after we receive the payment screenshot.\n"
+    f"✅ The {BOOKING_AMOUNT} is adjusted in your final visit amount.\n\n"
     f"Need help? Call us at {PHONE}."
 )
 
 PAYMENT_RECEIVED_TEXT = (
     "✅ *Thank you! We've received your file.*\n\n"
-    "If this is your payment screenshot, our team will check it and confirm your appointment shortly.\n\n"
+    "If this is your payment screenshot, our team will check it and confirm your booking shortly.\n\n"
     f"Haven't filled the registration form yet? 👉 {REGISTRATION_FORM_URL}"
 )
