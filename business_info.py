@@ -21,7 +21,7 @@ LOCATIONS = [
 ]
 
 TIMINGS = "6:30 AM to 11:00 PM"
-BOOKING_AMOUNT = "₹199"  # paid by UPI to book a session; adjusted in the final visit amount
+BOOKING_AMOUNT = "₹299"  # paid by UPI to book a session; adjusted in the final visit amount
 SERVICE_AREA = "Kolkata and its surrounding areas"
 
 SERVICES = [
