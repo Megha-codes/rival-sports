@@ -279,6 +279,8 @@
   .book-note { display: flex; gap: 12px; align-items: flex-start; font-size: 14px; color: var(--text-dark); background: var(--red-tint); border-radius: 12px; padding: 14px 16px; margin-bottom: 26px; }
   .book-note svg { width: 20px; height: 20px; flex: none; color: var(--red); margin-top: 2px; }
   .book-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn svg.ext { width: 15px; height: 15px; opacity: .85; }
+  .team-cta { display: flex; justify-content: center; margin-top: 32px; }
 
   /* booking payment (UPI QR) */
   .pay { margin-top: 56px; display: grid; grid-template-columns: 340px 1fr; gap: 48px; align-items: center; padding: 40px; border-radius: 22px; background: var(--charcoal); color: var(--light); box-shadow: 0 24px 60px rgba(46,46,48,.18); }
@@ -545,6 +547,7 @@
   <symbol id="i-zoom" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></g></symbol>
   <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
   <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
 </svg>
 
@@ -729,7 +732,10 @@
           <li><svg aria-hidden="true"><use href="#i-check"/></svg> Two centres in Kolkata, open early mornings to late nights</li>
           <li><svg aria-hidden="true"><use href="#i-check"/></svg> Emergency support on call: +91 98042 18167</li>
         </ul>
-        <a class="btn btn-red" href="#book">Book an assessment <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <div class="book-ctas">
+          <a class="btn btn-red" href="https://forms.gle/1ZQy8KrBSV5LBSKR9" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-form"/></svg> Open the booking form <svg class="ext" aria-hidden="true"><use href="#i-external"/></svg></a>
+          <a class="btn btn-ghost" href="#team">Meet the team <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
       </div>
     </div>
   </section>
@@ -769,6 +775,9 @@
             <p class="creds">BPT, COMT, CDNT, MIAP, CITP</p>
           </div>
         </article>
+      </div>
+      <div class="team-cta reveal">
+        <a class="btn btn-red" href="https://forms.gle/1ZQy8KrBSV5LBSKR9" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-form"/></svg> Book a session with our team <svg class="ext" aria-hidden="true"><use href="#i-external"/></svg></a>
       </div>
     </div>
   </section>
@@ -833,7 +842,7 @@
         </ol>
         <div class="book-note"><svg aria-hidden="true"><use href="#i-info"/></svg><div>Your booking is confirmed only after we receive the payment screenshot on WhatsApp. The ₹199 is adjusted in your final visit amount.</div></div>
         <div class="book-ctas">
-          <a class="btn btn-red" href="https://forms.gle/1ZQy8KrBSV5LBSKR9" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-form"/></svg> Open the form</a>
+          <a class="btn btn-red" href="https://forms.gle/1ZQy8KrBSV5LBSKR9" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-form"/></svg> Open the form in a new tab <svg class="ext" aria-hidden="true"><use href="#i-external"/></svg></a>
           <a class="btn btn-ghost" href="https://wa.me/919804218167?text=Hi%2C%20I%20have%20filled%20the%20registration%20form.%20Sending%20my%20payment%20screenshot." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg> Send screenshot</a>
         </div>
       </div>
@@ -958,7 +967,7 @@
       <h2 class="display">Start feeling<br><span class="red">better today.</span></h2>
       <p>Register online in two minutes, or send us a "Hi" on WhatsApp. Our assistant shares services, timings and directions right away.</p>
       <div class="hero-ctas">
-        <a class="btn btn-red" href="#book"><svg aria-hidden="true"><use href="#i-form"/></svg> Register now</a>
+        <a class="btn btn-red" href="https://forms.gle/1ZQy8KrBSV5LBSKR9" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-form"/></svg> Open the registration form <svg class="ext" aria-hidden="true"><use href="#i-external"/></svg></a>
         <a class="btn btn-ghost" href="https://wa.me/919804218167?text=Hi" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg> Chat on WhatsApp</a>
         <a class="btn btn-ghost" href="tel:+919804218167"><svg aria-hidden="true"><use href="#i-phone"/></svg> Call us</a>
       </div>
@@ -987,7 +996,7 @@
         <h4>Contact</h4>
         <ul>
           <li><a href="tel:+919804218167">+91 98042 18167</a></li>
-          <li><a href="#book">Registration form</a></li>
+          <li><a href="https://forms.gle/1ZQy8KrBSV5LBSKR9" target="_blank" rel="noopener">Registration form ↗</a></li>
           <li><a href="https://wa.me/919804218167?text=Hi" target="_blank" rel="noopener">WhatsApp us</a></li>
           <li><a href="https://www.instagram.com/thesportsorthophysio/" target="_blank" rel="noopener">Instagram</a></li>
           <li><a href="https://bot.rivalsports.in/privacy">Privacy policy</a></li>
